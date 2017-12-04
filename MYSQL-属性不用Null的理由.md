@@ -121,7 +121,7 @@ Time: 0.006s
 mysql root@localhost:cygwin> desc select * from table_3 where user_name = null\G
 ***************************[ 1. row ]***************************
 id            | 1
-select_type   | SIMPLE
+select_type   | SIMPLE 
 table         | None
 type          | None
 possible_keys | None
